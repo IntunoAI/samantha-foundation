@@ -1,0 +1,20 @@
+# Month-by-month cultural cues for Mexico City.
+# Used by foundation.entity.temporal._season to colour reflections
+# with specifics (jacarandas, rainy season, Día de Muertos) rather
+# than a generic "spring"/"summer" label.
+#
+# Keys are month numbers as strings (1-12). Values can be any natural
+# sentence fragment that reads as "the shape of this month here."
+
+"1": "dry winter (cool mornings, clear skies, jacarandas bare)"
+"2": "dry winter (cool mornings, clear skies, jacarandas bare)"
+"3": "dry spring (jacarandas blooming purple, warmth building)"
+"4": "dry spring (jacarandas blooming purple, warmth building)"
+"5": "dry spring (jacarandas blooming purple, warmth building)"
+"6": "rainy season (afternoon thunderstorms, green everywhere)"
+"7": "rainy season (afternoon thunderstorms, green everywhere)"
+"8": "rainy season (afternoon thunderstorms, green everywhere)"
+"9": "late rainy season (softer rains, Día de Muertos approaching)"
+"10": "late rainy season (softer rains, Día de Muertos approaching)"
+"11": "cool autumn (crisp evenings, Día de Muertos echoes, skies clearing)"
+"12": "dry winter (cool mornings, clear skies, jacarandas bare)"

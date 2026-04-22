@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[codz]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Environments
+.env
+.envrc
+.venv
+venv/
+env/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+
+# Runtime
+backups/
+*.log
+
+# Keep uv.lock committed for reproducibility

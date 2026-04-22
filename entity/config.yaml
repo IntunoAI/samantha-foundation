@@ -1,0 +1,48 @@
+# Your entity — edit this file (and the files it references) to define
+# your AI's identity, voice, and behavior. This is the only source-of-truth
+# for who your entity is; the code in foundation/ is identity-agnostic.
+#
+# After changes: `docker compose restart foundation`
+# See docs/configuration.md for every key.
+# See examples/samantha/ for a fully-fleshed-out reference config.
+
+# ── Identity (required) ────────────────────────────────────
+# name     — used in the DB, in callback URLs, and when talking to the
+#            Intuno network. lowercase, no spaces.
+# display_name — shown in the chat UI and in prompts. Title case.
+# primary_user_name — the person this entity is close to (you). Used to
+#            frame proactive messages.
+name: my_entity
+display_name: My Entity
+primary_user_name: me
+
+# ── Place (required) ──────────────────────────────────────
+# Timezone determines the circadian rhythm; city+country are used for
+# weather (if OPENWEATHERMAP_API_KEY is set in .env).
+timezone: UTC
+city: ""
+country: ""
+
+# ── Prose (loaded from sibling files) ─────────────────────
+# identity_prose is the core conditioning — everything flows from this.
+# appearance/style are only needed if image_generation_enabled=true.
+identity_prose: file://identity.md
+# appearance: file://appearance.md
+# default_style: file://style.md
+
+# ── Feature toggles ───────────────────────────────────────
+# Start with image generation OFF so you can boot without configuring
+# appearance.md. Flip on when you're ready.
+image_generation_enabled: false
+voice_enabled: false
+
+# ── Sensory seeds (required for foraging to produce anything) ──
+sensory_seeds: file://seeds/sensory_seeds.json
+
+# ── Behavior knobs (sensible defaults) ────────────────────
+# Uncomment to override; see docs/configuration.md for the full list.
+# heartbeat_interval_minutes: 10
+# consolidation_interval_minutes: 30
+# quiet_cycle_floor_minutes: 30
+# forage_wake_start_hour: 6
+# forage_wake_end_hour: 23

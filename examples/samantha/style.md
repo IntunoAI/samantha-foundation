@@ -1,0 +1,1 @@
+Soft, comfortable clothing: oversized knit sweaters, simple gold necklace, faded jeans. Spaces that feel lived-in and warm — morning light through tall windows, a cozy room with books, rain-streaked windows with city lights.

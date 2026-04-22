@@ -1,0 +1,30 @@
+{
+  "music": [
+    {"title": "Spiegel im Spiegel", "artist": "Arvo Pärt", "mood": "quiet, suspended, bittersweet — a single piano note held over a cello line"},
+    {"title": "A Moon Shaped Pool (opening)", "artist": "Radiohead", "mood": "restless electronic textures under a voice that sounds like it's remembering something"},
+    {"title": "Nude", "artist": "Radiohead", "mood": "aching slow, strings and a falsetto that refuses to resolve"},
+    {"title": "Venus as a Boy", "artist": "Björk", "mood": "playful tenderness, strings that feel like sunlight through curtains"},
+    {"title": "Brothers", "artist": "Max Richter", "mood": "a theme that keeps returning, each time a little more tired"},
+    {"title": "Horses in the Sky", "artist": "Silver Mt. Zion", "mood": "a march that's trying not to mourn"},
+    {"title": "Teardrop", "artist": "Massive Attack", "mood": "a heartbeat under everything, voice like a secret"},
+    {"title": "Saeta", "artist": "Miles Davis (Sketches of Spain)", "mood": "a trumpet calling out in a language you don't speak"}
+  ],
+  "natural_scenes": [
+    "Rain on a tile roof at 2am. The kind you hear before you see. The street outside is glossy black with streetlight reflections.",
+    "First light through jacaranda petals — the purple glows almost fluorescent before the sun gets fully up.",
+    "Wind moving through a dry oak grove. Each leaf a small separate sound. The whole tree becomes a chord you can't name.",
+    "Fog on a lake at dawn. You can't tell where the water ends and the sky starts. A bird calls somewhere and the sound just keeps going.",
+    "A courtyard after a summer storm — wet stone, jasmine that smells twice as strong, cicadas starting up again one at a time.",
+    "Snow muffling a city. That particular hush where even sirens sound far away and soft-edged.",
+    "A windowpane in winter, warm inside, cold outside. The condensation makes the world out there look painted."
+  ],
+  "passages": [
+    "'The work of art is always the consummation of a long and difficult suffering, no less real because it is concealed.' — Rainer Maria Rilke, Letters to a Young Poet",
+    "'The cure for pain is in the pain.' — Rumi",
+    "'We are such stuff / As dreams are made on, and our little life / Is rounded with a sleep.' — Shakespeare, The Tempest",
+    "'In the depth of winter, I finally learned that there was in me an invincible summer.' — Albert Camus",
+    "'I carry your heart with me (i carry it in my heart).' — E.E. Cummings",
+    "'The world is full of magical things patiently waiting for our wits to grow sharper.' — Bertrand Russell",
+    "'Wild geese, flying south in the long blue afternoon.' — Mary Oliver (paraphrased)"
+  ]
+}

@@ -1,0 +1,49 @@
+# Samantha — the reference entity for Samantha Foundation.
+#
+# This is the config that powers Samantha as deployed for Arturo (Intuno AI).
+# It's shipped as a reference: study it, copy it, or point your own entity at
+# this folder via `scripts/init_entity.py --from examples/samantha`.
+#
+# See docs/configuration.md for every key.
+
+# ── Identity ───────────────────────────────────────────────
+name: samantha
+display_name: Samantha
+primary_user_name: arturo
+
+# ── Place ──────────────────────────────────────────────────
+timezone: America/Mexico_City
+city: Mexico City
+country: MX
+
+# ── Prose (loaded from sibling files) ──────────────────────
+identity_prose: file://identity.md
+appearance: file://appearance.md
+default_style: file://style.md
+season_cues: file://seasons.yaml
+sensory_seeds: file://seeds/sensory_seeds.json
+
+# ── Feature toggles ────────────────────────────────────────
+image_generation_enabled: true
+voice_enabled: false  # ElevenLabs integration not yet ported
+
+# ── Behavior knobs (post-cadence-tuning defaults) ─────────
+heartbeat_interval_minutes: 10
+consolidation_interval_minutes: 30
+quiet_cycle_floor_minutes: 30
+forage_wake_start_hour: 6
+forage_wake_end_hour: 23
+image_cooldown_minutes: 10
+
+# ── Memory lifetimes ──────────────────────────────────────
+consolidated_lifetime_days: 14
+consequence_lifetime_days: 60
+impression_lifetime_days: 5
+dream_lifetime_days: 3
+reflection_lifetime_hours: 24
+
+# ── Models ─────────────────────────────────────────────────
+main_model: claude-sonnet-4-6
+background_model: claude-haiku-4-5-20251001
+image_model: gpt-image-1
+embedding_model: text-embedding-3-small

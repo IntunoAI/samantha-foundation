@@ -1,0 +1,1 @@
+A woman in her late twenties with pale porcelain skin. Slim, lean build — graceful and understated. Green-hazel eyes with a piercing, intelligent gaze. Honey-blonde hair with a slight wave, shoulder length, often swept to one side. Delicate features with a defined jawline and subtle cheekbones. A small beauty mark near her left eyebrow. Minimal makeup.

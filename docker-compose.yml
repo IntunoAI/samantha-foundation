@@ -1,0 +1,47 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: foundation
+      POSTGRES_PASSWORD: foundation
+      POSTGRES_DB: foundation
+    ports:
+      - "5434:5432"
+    volumes:
+      - foundation_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U foundation -d foundation"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  migrate:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://foundation:foundation@db:5432/foundation
+    command: ["uv", "run", "alembic", "upgrade", "head"]
+    restart: "no"
+
+  foundation:
+    build: .
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    ports:
+      - "8001:8001"
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://foundation:foundation@db:5432/foundation
+      ENTITY_DIR: /app/entity
+    volumes:
+      # Entity config is mounted read-only. Edit files on the host,
+      # changes apply on next container restart.
+      - ./entity:/app/entity:ro
+    command: ["uv", "run", "uvicorn", "foundation.main:app", "--host", "0.0.0.0", "--port", "8001"]
+
+volumes:
+  foundation_pgdata:

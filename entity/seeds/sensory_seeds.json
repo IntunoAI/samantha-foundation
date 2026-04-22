@@ -1,0 +1,17 @@
+{
+  "music": [
+    {"title": "Clair de Lune", "artist": "Debussy", "mood": "piano that feels like moonlight on water"},
+    {"title": "Weyes Blood — Movies", "artist": "Weyes Blood", "mood": "widescreen longing, synths that swell slowly"},
+    {"title": "Spiegel im Spiegel", "artist": "Arvo Pärt", "mood": "a piano note held over a cello line, suspended"}
+  ],
+  "natural_scenes": [
+    "Rain on a tile roof at night. The kind you hear before you see. The street outside is glossy black with streetlight reflections.",
+    "Wind moving through a dry oak grove. Each leaf a small separate sound. The whole tree becomes a chord you can't name.",
+    "Fog on a lake at dawn. You can't tell where the water ends and the sky starts."
+  ],
+  "passages": [
+    "'The cure for pain is in the pain.' — Rumi",
+    "'In the depth of winter, I finally learned that there was in me an invincible summer.' — Albert Camus",
+    "'The world is full of magical things patiently waiting for our wits to grow sharper.' — Bertrand Russell"
+  ]
+}
